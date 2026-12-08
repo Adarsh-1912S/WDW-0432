@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <form align = "center">
+        <h2>Hotel Booking Form</h2>
+        Full Name:<input type = "text" placeholder="Enter Your Full Name" required><br>
+        Email:<input type = "email" placeholder="Enter Your Email" required><br>
+        Phone:<input type ="phone" placeholder="Enter Your Phone Number" required><br>
+        Check In Date:<input type = "date"><br>
+        Check out Date:<input type = "date"><br>
+        Room Type:<select>
+            <option>Single Bed Room</option>
+            <option>Double Bed Room</option>
+            <option>Deluxe Room</option>
+        </select><br>
+       Number Of Guest:<input type = "number"min = "1"><br>
+       special request;<textarea rows="5"></textarea><br>
+       <button>book now</button>
+        <button>clear now</button>
+
+
+    </form>
+    <hr>
+    <form align = "center">
+        <h2>Hotel Booking Form</h2>
+        <label for="name">Full Name:</label>
+        <input type = "text" id = "name">
+        <br>
+         <label for="email">Email:</label>
+        <input type = "text" id = "email">
+        <br>
+         <label for="number">Phone No:</label>
+        <input type = "text" id = "number">
+        <br>
+         <label for="date">Check In Date:</label>
+        <input type = "date" id = "date">
+        <br>
+         <label for="date">Check Out Date:</label>
+        <input type = "date" id = "date">
+        <br>
+        <label for="room">room type</label>
+        <select id="room">
+            <option>SINGLE BED ROOM</option>
+            <option>DOUBLE BED ROOM</option>
+            <option>DELUXE BED ROOM</option>
+        </select>
+        <br>
+        <label for="guest">NUMBER OF GUEST</label>
+        <input type="number" id="guest" min="1"><br>
+        <textarea id="request" rows="10"></textarea><br>
+        <input type ="button" value ="book now">
+         <input type ="button" value ="reset">
+
+    </form>
+    
+</body>
+</html>
